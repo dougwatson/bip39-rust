@@ -1,0 +1,10 @@
+/target
+.DS_Store
+.history
+*~
+*.key
+*.zip
+*.gz
+*.wasm
+*.bk
+*.dat

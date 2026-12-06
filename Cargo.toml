@@ -1,0 +1,17 @@
+[package]
+name = "bip39-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Derive Bitcoin addresses from a BIP-39 recovery phrase (Rust port of github.com/dougwatson/bip39)"
+
+[[bin]]
+name = "bip39"
+path = "src/main.rs"
+
+[[bin]]
+name = "xpub"
+path = "src/bin/xpub.rs"
+
+[dependencies]
+bip39 = "2"
+bitcoin = "0.32"
